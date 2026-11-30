@@ -798,3 +798,32 @@ h3 {
 
 @media(max-width:900px) { .esdec-videos { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media(max-width:480px) { .esdec-videos { grid-template-columns:1fr; } .esdec-story-grid { grid-template-columns:1fr; } }
+
+/* Casos de trabajo: resultados, decisiones y evidencia */
+.case-intro { margin-top: .75rem; }
+.case-role { color: var(--muted); max-width: 75ch; }
+.case-role strong { color: var(--text); }
+.case-outcomes { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); gap: .75rem; margin: 1.25rem 0; padding: 0; }
+.case-outcomes li { border: 1px solid var(--line); border-top: 3px solid var(--accent); border-radius: 12px; background: var(--surface); padding: .9rem 1rem 1rem; }
+.case-outcomes strong { display: block; color: var(--accent); font-size: clamp(1.25rem, 3vw, 1.85rem); line-height: 1.25; margin-bottom: .35rem; }
+.case-outcomes span { display: block; line-height: 1.5; }
+.case-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 1.2rem 0; }
+.case-step { min-width: 0; border-top: 1px solid var(--line); padding: .75rem 0 0; }
+.case-step p { margin: 0; }
+.case-step .case-step-label { font-weight: 750; margin-bottom: .4rem; color: var(--accent); }
+.case-evidence-title { margin: 1.6rem 0 0; }
+.project-body .case-steps { grid-template-columns: 1fr; gap: .65rem; }
+.project-card img[src$="mlops-gauge.png"] { object-fit: contain; background: #0e1117; }
+@media (max-width: 740px) { .case-steps { grid-template-columns: 1fr; gap: .75rem; } }
+.case-results-label { margin: 1.25rem 0 .45rem; font-weight: 750; }
+.case-results-label + .case-outcomes { margin-top: 0; }
+
+/* Recorrido comercial de Fuerza Natural */
+.case-funnel { border-top: 1px solid var(--line); padding-top: 1rem; margin: 1.5rem 0; }
+.case-funnel h4 { margin: 0 0 .45rem; font-size: 1.2rem; }
+.case-funnel ol { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .8rem; padding: 0; margin: 1rem 0; list-style: none; }
+.case-funnel li { border: 1px solid var(--line); border-radius: 12px; padding: .85rem; min-width: 0; }
+.case-funnel li strong { display: block; margin-bottom: .35rem; color: var(--accent); }
+.case-funnel li span { display: block; line-height: 1.5; }
+@media (max-width: 850px) { .case-funnel ol { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 470px) { .case-funnel ol { grid-template-columns: 1fr; } }
